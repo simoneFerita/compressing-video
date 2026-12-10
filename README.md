@@ -17,5 +17,5 @@ If --gpu and --cpu are not specified, the script automatically detects whether t
 
 How to use verifica_dipendenze.bat:
 - Double-click the file (but without arguments, the Python script will prompt for an input file)
-- From the terminal: check_dependencies.bat "filename.mp4" --gpu
+- From the terminal: verifica_dipendenze.bat "filename.mp4" --gpu
 - The batch file checks all dependencies, installs them if missing (ffmpeg via winget), then runs the Python script and waits for a keystroke before exiting.
