@@ -9,3 +9,5 @@ python compress_video.py "video.mp4"
 
 # With custom target size
 python compress_video.py "video.mp4" output.mp4 --size 175 --gpu
+
+If --gpu and --cpu are not specified, the script automatically detects whether the h264_nvenc encoder is available and uses it; otherwise, it falls back to the CPU. The two flags are mutually exclusive.
